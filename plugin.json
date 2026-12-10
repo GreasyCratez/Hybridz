@@ -1,0 +1,46 @@
+{
+  "name": "Hybridz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.1",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Hbdz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "HYBRIDZ",
+  "knobs": [
+    {
+      "parameter": 16,
+      "label": "Freq"
+    },
+    {
+      "parameter": 5,
+      "label": "Wave"
+    },
+    {
+      "parameter": 3,
+      "label": "Dry"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 83,
+      "label": "Octave"
+    },
+    {
+      "parameter": 17,
+      "label": "Reso"
+    },
+    {
+      "parameter": 54,
+      "label": "Reverb"
+    }
+  ],
+  "file32": "VST/hybridz-arm32.so",
+  "file64": "VST/hybridz-arm64.so",
+  "description": "Polyphonic tracking synthesizer in the style of a synth pedal with a screen: it hears your guitar, bass, voice or loop and re-synthesizes it with two oscillators (20 sync-able waves, 30 morphing tables, 30 sample voices, user slots), 11 filters, three ADSRs, two LFOs, an envelope follower, a 28-way mod matrix and four effects (drive, mod, delay, reverb). Fundamentals and harmonics are tracked separately. Plus the face encoders, footswitch banks and a BENT page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "hybridz",
+  "kind": "effect",
+  "style": "multi-fx",
+  "family": "Synth",
+  "tags": ["guitar-synth", "polyphonic", "pitch-tracking", "wavetable", "sampler", "filter", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "synthesizer", "multi-effects", "stereo"],
+  "vst3": "Fx|Generator|Guitar"
+}
