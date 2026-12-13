@@ -23,6 +23,7 @@
 // MIDI: the MPC gives effects no MIDI and drops plugin MIDI output (SDK host contract): no MIDI in, no MIDI out.
 
 #include "mpc_plugin.h"
+#include "gc_preset_report.h"   // the MPC's knobs follow a preset pick
 #include "hbz_engine.h"
 #include "hbz_names.h"
 #include "hbz_params.h"
@@ -280,7 +281,7 @@ private:
         i.name = "Hybridz";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('H', 'b', 'd', 'z');   // == "uid" in plugin.json
-        i.version = 1000;
+        i.version = 1020;
         i.isInstrument = false;
         i.numInputs = 2;
         i.numOutputs = 2;
@@ -418,4 +419,4 @@ private:
     std::atomic<bool> resetPending_{ true };
 };
 
-MPC_PLUGIN_ENTRY(Hybridz)
+GC_PLUGIN_ENTRY(Hybridz)
