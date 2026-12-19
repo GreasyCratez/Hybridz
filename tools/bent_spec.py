@@ -114,6 +114,22 @@ bb.qlink_rects = _qlink_rects
 bb.SLOT_X = list(COL_X)
 
 
+_control_layout = bb.control_layout
+
+
+def _layout_48(ctl, row, col):
+    """The Track Cap segments at 50 px tall (the shared board draws them 40 px, under the 48 px touch minimum)."""
+    out = _control_layout(ctl, row, col)
+    for wd in out:
+        if wd["kind"] == "bseg":
+            wd["y"] -= 3
+            wd["h"] = 50
+    return out
+
+
+bb.control_layout = _layout_48
+
+
 def qlink_columns(spec):
     """The two Q-Link banks as columns, top to bottom (parameter names)."""
     return [[c["param"] for c in spec["top"]], [c["param"] for c in spec["bottom"]]]

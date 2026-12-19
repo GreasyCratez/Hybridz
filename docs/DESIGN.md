@@ -73,3 +73,19 @@ types, a cheaper reverb.
 | cross-stitch motifs (blue checker, yellow diamond, red diamond, red checker, green / blue x) | the same stitch: a blue record, a yellow crate, a red snake, a red chimera head, green / blue x |
 | four encoders on a frosted cloud with red / yellow / green / blue rings | the same; they are the PEDAL page's first Q-Link bank |
 | ten page buttons | drawn as decoration; the MPC's tabs switch pages |
+
+## 3D face (0.2.0, 2026-12-18)
+
+Skin only; DSP, parameters and Q-Links are 0.1.2's. The PEDAL page is a path-traced pedal on the butcher-block desk
+(handbook `pedal-3d-process.md` + `desk-and-margins.md`), the control deck lying beside it as a sheet of the same
+off-white. `tools/face_geom.py` (positions) -> `tools/face_paint.py` (print, cloud light, screen) and
+`tools/desk_wood.py` (house wood) -> `tools/render_pedal.py` (Blender: `--desk`, the plate, `--pressed`) ->
+`tools/chassis/`, checked in, so a build never needs Blender. 3D: the rounded die-cast box with its seam, the raised
+frosted cloud, four knurled black encoders in emissive colour rings, ten black page buttons, the glossy screen,
+chrome hex-nut footswitches, LED domes, and the DC and two 1/4" plugs standing out of the back. Live on top: encoder
+pointer strips (from `anchors.json`), the four screen gauges, values, lamps, pressed footswitch patches, BYPASS.
+The maker-name text on the face and page footers is now the Greasy.wtf mark. PEDAL touch keys are 48 px and its live
+text 22 px (SDK 1.2 design rules). The other card pages keep their controls, now on a sheet on the desk. BENT is
+unchanged except its three Track Cap segments, 50 px tall instead of 40 (the patch is in `tools/bent_spec.py`,
+as on Prismz). Checked on the PC only.
+

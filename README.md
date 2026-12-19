@@ -7,14 +7,14 @@ three envelopes, two LFOs, an envelope follower, a mod matrix and four effects.
 
 ![Hybridz, PEDAL page](docs/skin-preview/Hybridz%20-%20PEDAL%20(clean).png)
 
-The first screen is split in two. The left half is the pedal face: the four coloured encoders on their frosted cloud
+The first screen is split in two. The left half is the pedal in 3D: the four coloured encoders on their frosted cloud
 (red, yellow, green, blue), the three footswitches and the screen. The right half holds the three pages you reach for
 while playing: LEVEL, TRACKER and FILTER. The other tabs follow the pedal's own pages, each drawn as a screen card
 with its four controls in the pedal's four colours, top to bottom.
 
 Not affiliated with or endorsed by the makers of the original hardware.
 
-**Status:** 0.1.2 (2026-12-12): preset-pick fix only (the knobs follow a preset picked in the PRESET menu); built and tested offline, not yet tried on an MPC. 0.1.1 (2026-12-10): skin only: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Built and tested offline 2026-12-10 (validator 0 errors / 0 warnings, host_sim PASS, Q-Links unchanged); tested on the MPC Key 61 (MPC OS 3.10.1.12) on 2026-12-10.
+**Status:** 0.2.0 (2026-12-18): skin only: the pedal is now a 3D object on a wooden desk, the deck beside it; bigger touch keys and value text on the first page. Built and tested offline; tested on the MPC Key 61 (MPC OS 3.11.0.12), 2026-12-19. 0.1.2 (2026-12-12): preset-pick fix only (the knobs follow a preset picked in the PRESET menu); built and tested offline, not yet tried on an MPC. 0.1.1 (2026-12-10): skin only: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Built and tested offline 2026-12-10 (validator 0 errors / 0 warnings, host_sim PASS, Q-Links unchanged); tested on the MPC Key 61 (MPC OS 3.10.1.12) on 2026-12-10.
 
 **Earlier status: 0.1.0, built and tested on the computer (2026-12-09).** Installed on an MPC Key 61 on 2026-12-10. Not tried on an MPC Sample or a 64-bit MPC.
 
@@ -149,6 +149,7 @@ code (`tools/make_content.py`, MIT); nothing is sampled from anywhere. The skin 
 
 ## Changes
 
+* **0.2.0** (2026-12-18): Skin only: the PEDAL page is a rendered 3D pedal (frosted cloud, four encoders lit in their colours, chrome footswitches, glossy screen) on a butcher-block desk with the control deck beside it; the other card pages lie on the same desk. Bigger touch keys and value text on the PEDAL page, the Greasy.wtf mark in place of the maker-name text. Sound, parameters and Q-Links unchanged.
 * **0.1.2** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.1.1** (2026-12-10): First release. Tested on the MPC Key 61 (MPC OS 3.10.1.12) on 2026-12-10.
 * **0.1.0** (2026-12-09): First build: polyphonic tracker (FULL RANGE, GTR FAST, MONO BASS) with separate harmonics,
